@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ sarlavha }}{% endblock %}
+
+
+{% block content %}
+
+<h1>{{ sarlavha }}</h1>
+
+<p class="meta">
+    Jami maqolalar: {{ jami }}
+</p>
+
+
+<ul>
+
+{% for maqola in maqolalar %}
+
+    <li>
+
+        <a href="{% url 'detail' maqola.pk %}">
+            {{ maqola.sarlavha }}
+        </a>
+
+        - {{ maqola.muallif }}
+
+    </li>
+
+{% endfor %}
+
+</ul>
+
+
+{% endblock %}

@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+{{ maqola.sarlavha }}
+{% endblock %}
+
+
+{% block content %}
+
+
+<h1>{{ maqola.sarlavha }}</h1>
+
+
+<p class="meta">
+    Muallif: {{ maqola.muallif }}
+</p>
+
+
+<p>
+    Kategoriya: {{ maqola.kategoriya }}
+</p>
+
+
+<p>
+    Sana: {{ maqola.sana }}
+</p>
+
+
+<hr>
+
+
+<p>
+    {{ maqola.matn }}
+</p>
+
+
+<p>
+    Chop etilgan:
+    {{ maqola.chop_etilgan }}
+</p>
+
+
+<p>
+<a href="{% url 'royxat' %}">
+    &larr; Ro'yxatga qaytish
+</a>
+</p>
+
+
+{% endblock %}
